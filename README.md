@@ -46,3 +46,12 @@ Financial research & valuation, Python, SQL, Excel / financial modelling, Power 
 - [notion/ferrero-greenpoint.md](notion/ferrero-greenpoint.md) — Notion portfolio page migrated
 - [linkedin/posts.md](linkedin/posts.md) — LinkedIn posts archive
 - [index.html](index.html) — GitHub Pages site
+
+
+## Notion projects (all 5)
+
+1. [Ferrero | GreenPoint Performance & Sustainability Review](notion/ferrero-greenpoint.md) — Power BI
+2. [Corporate Credit Risk Screener | Introduction to Python in Finance](notion/corporate-credit-risk-screener.md) — Python credit screening. Source: https://crystalline-opinion-142.notion.site/Corporate-Credit-Risk-Screener-Introduction-to-Python-in-Finance-425ee4254a828100aa57c34a1257e131
+3. [Monetary Policy Transmission & Corporate Debt Vulnerability in Germany](notion/monetary-policy-germany.md) — empirical panel analysis. Source: https://crystalline-opinion-142.notion.site/Monetary-Policy-Transmission-Corporate-Debt-Vulnerability-in-Germany-Empirical-Panel-Analysis-41fee4254a82817799d8e40ee2f6088c
+4. [FMCG Financial Reporting & Sales Performance FY2021](notion/fmcg-powerbi.md) — Power BI. Source: https://crystalline-opinion-142.notion.site/FMCG-Financial-Reporting-Sales-Performance-FY2021-41fee4254a8281b59d3bd58340e80f5e
+5. [Loire Outdoor Distribution | Audit Analytics & Journal Entry Testing](notion/loire-audit.md) — audit analytics. Source: https://crystalline-opinion-142.notion.site/Loire-Outdoor-Distribution-Audit-Analytics-Journal-Entry-Testing-41fee4254a828189b7d9ccfed011c540
